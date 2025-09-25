@@ -1,0 +1,1 @@
+export const prompt = `Summarize the following text. Keep it factual and concise. Return ONLY valid JSON that matches the provided schema.`;
